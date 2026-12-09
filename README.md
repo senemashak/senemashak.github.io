@@ -4,7 +4,7 @@ This folder contains an editable static website prepared for **senemashak.github
 
 ## 1. Preview the files
 
-Extract the ZIP first, then open `index.html` in a web browser. Keep `styles.css`, both favicon files, and the `assets` folder next to it. The full-resolution photo is `assets/photo.png`.
+Extract the ZIP first, then open `index.html` in a web browser. Keep `styles.css` and the `assets` folder next to it. The full-resolution photo is `assets/photo.png`.
 
 Click any section heading — Research, News, Experience, Teaching, or Expository — to show or hide that section. All five start closed. The page has no navigation menu; the headings themselves are the navigation.
 
@@ -23,10 +23,6 @@ There is no need to connect GitHub to ChatGPT. This publishes a separate GitHub-
 ```text
 index.html             All website text, research entries, and links
 styles.css             Fonts, colors, spacing, and responsive layout
-favicon.svg            Flower used in the browser tab
-favicon.ico            Browser fallback for the same flower (16–256 px)
-favicon-192.png        High-resolution flower for phones and search results
-apple-touch-icon.png   iPhone/iPad home-screen flower
 assets/
   photo.png            Original 898 × 1282 photograph, unchanged
 files/
