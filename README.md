@@ -6,7 +6,7 @@ This folder contains an editable static website prepared for **senemashak.github
 
 Extract the ZIP first, then open `index.html` in a web browser. Keep `styles.css`, both favicon files, and the `assets` folder next to it. The full-resolution photo is `assets/photo.png`.
 
-Click any flower heading — Research, News, Experience, Teaching, or Expository — to show or hide that section. All five start closed. The page has no navigation menu; the headings themselves are the navigation.
+Click any section heading — Research, News, Experience, Teaching, or Expository — to show or hide that section. All five start closed. The page has no navigation menu; the headings themselves are the navigation.
 
 ## 2. Put the site on GitHub Pages
 
@@ -23,7 +23,7 @@ There is no need to connect GitHub to ChatGPT. This publishes a separate GitHub-
 ```text
 index.html             All website text, research entries, and links
 styles.css             Fonts, colors, spacing, and responsive layout
-favicon.svg            Flower used in the tab and Expository toggle
+favicon.svg            Flower used in the browser tab
 favicon.ico            Browser fallback for the same flower (16–256 px)
 favicon-192.png        High-resolution flower for phones and search results
 apple-touch-icon.png   iPhone/iPad home-screen flower
@@ -69,7 +69,7 @@ Each has an uppercase HTML comment to help you find it. Copy the appropriate com
 
 ### Open or close a section by default
 
-Research, News, Experience, Teaching, and Expository are each a `<details class="toggle">` element whose flower heading opens and closes it. All five start collapsed, so the page opens to the introduction, the photograph, and the five headings. To make one start expanded, add the word `open` to its opening tag, as in `<details id="research" class="section toggle" open>`; delete that word to collapse it again.
+Research, News, Experience, Teaching, and Expository are each a `<details class="toggle">` element whose heading opens and closes it. All five start collapsed, so the page opens to the introduction, the photograph, and the five headings. To make one start expanded, add the word `open` to its opening tag, as in `<details id="research" class="section toggle" open>`; delete that word to collapse it again.
 
 ### Change the picture
 
@@ -81,7 +81,7 @@ The palette is at the top of `styles.css`. The page and titles use the same seri
 
 ## 4. Check an update
 
-Review the site on a wide screen and on your phone. Check the intro/photo divider, the email, a paper resource link, the flower toggle, and any URLs you changed. If the GitHub site still shows an old version, check that the deployment finished, then refresh the page.
+Review the site on a wide screen and on your phone. Check the intro/photo divider, the email, a paper resource link, the section toggles, and any URLs you changed. If the GitHub site still shows an old version, check that the deployment finished, then refresh the page.
 
 The website itself has no analytics, third-party scripts, font downloads, or embedded credentials. Its one script, at the bottom of `index.html`, does a single thing: when someone arrives at an address ending in `#research` or another section name, it opens that section. With JavaScript switched off, every heading still opens by being clicked. The posters, slides, thesis, and expository PDFs are served from `files/` in this repository, so they no longer depend on Google Drive sharing settings. To replace one, upload a PDF of the same filename. The pronunciation audio and the arXiv papers are still **external links**.
 

@@ -7,8 +7,9 @@
   --text: #292722;
   --black: #111111;
   --blue: #456a82;
-  --green: #4b694e;
+  --mauve: #6b4f62; /* Dark pinkish-purple gray: section headings and intro links. */
   --orange: #a95730;
+  --shade: #e7dadc; /* Light pinkish gray behind a link or heading being pointed at or clicked. */
   --stanford-red: #5e0d0d;
   --muted-blue: #456a82;
   --soft-black: #5b564e;
@@ -27,9 +28,20 @@ body {
   font-size: 1rem;
   line-height: 1.65;
 }
-a { color: var(--blue); text-decoration: none; text-underline-offset: 0.18em; }
+a { color: var(--blue); text-decoration: none; }
 a:visited { color: var(--blue); }
-a:hover { text-decoration: underline; }
+/* Links and section headings are shaded, never underlined. The shadow widens the
+   shade a little without moving the text. */
+a, .toggle > summary h2, .paper-filter label {
+  border-radius: 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  -webkit-tap-highlight-color: var(--shade);
+}
+a:active, .toggle > summary:active h2, .paper-filter label:active { background: var(--shade); box-shadow: 0 0 0 3px var(--shade); }
+@media (hover: hover) {
+  a:hover, .toggle > summary:hover h2, .paper-filter label:hover { background: var(--shade); box-shadow: 0 0 0 3px var(--shade); }
+}
 a:focus-visible, summary:focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 4px;
@@ -49,7 +61,7 @@ h1 {
   letter-spacing: -0.035em;
   color: var(--black);
 }
-h2 { color: var(--green); font-weight: 400; font-size: 1.4rem; line-height: 1.3; margin: 0 0 16px; }
+h2 { color: var(--mauve); font-weight: 400; font-size: 1.4rem; line-height: 1.3; margin: 0 0 16px; }
 h3, h4 { color: var(--black); line-height: 1.4; }
 p { margin: 0 0 14px; }
 .page-grid {
@@ -83,7 +95,7 @@ p { margin: 0 0 14px; }
 #intro { scroll-margin-top: 24px; }
 .separated { margin-top: 9px; border-top: 1px solid var(--rule); }
 .stanford-red, .stanford-red:visited { color: var(--stanford-red); }
-.green, .green:visited { color: var(--green); }
+.mauve, .mauve:visited { color: var(--mauve); }
 .muted-blue, .muted-blue:visited { color: var(--muted-blue); }
 .orange, .orange:visited { color: var(--orange); }
 .text-link, .text-link:visited { color: inherit; }
@@ -97,11 +109,12 @@ p { margin: 0 0 14px; }
 .paper p:last-child { margin-bottom: 0; }
 .paper a, .paper a:visited { color: inherit; }
 .paper .award, .paper .award:visited, .award { color: var(--orange); }
-.resources a + a { margin-left: 7px; }
-.resource-label { color: var(--blue); } /* The words inside the brackets; the brackets keep the text color. */
+.resources a + a { margin-left: 12px; }
+.resource-label { color: var(--blue); } /* arXiv, poster, slides, talk. */
 /* Venues listed under a "Preliminary version … appeared at" line, indented. */
 .venue-list { list-style: none; margin: 0 0 3px; padding-left: 1.5em; color: var(--soft-black); font-size: 0.96875rem; }
 .venue-list li { margin: 0 0 3px; }
+.venue-list a + a { margin-left: 8px; }
 /* Supporting lines — venues, status, instructors, the email — sit a shade
    lighter than the body text. */
 .venue, .status, .resources, .note { color: var(--soft-black); }
@@ -111,10 +124,10 @@ p { margin: 0 0 14px; }
    (id view-selected) is checked on arrival and shows only the recent group. */
 .paper-view { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
 .paper-filter { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0 0 22px; font-size: 1.2rem; }
-.paper-filter label { color: var(--muted); cursor: pointer; text-underline-offset: 0.25em; }
-.paper-filter label:hover { color: var(--text); text-decoration: underline; }
+.paper-filter label { color: var(--muted); cursor: pointer; }
+.paper-filter label:hover { color: var(--text); }
 #view-all:checked ~ .paper-filter [for="view-all"],
-#view-selected:checked ~ .paper-filter [for="view-selected"] { color: var(--black); text-decoration: underline; text-decoration-color: var(--orange); }
+#view-selected:checked ~ .paper-filter [for="view-selected"] { color: var(--black); background: var(--shade); box-shadow: 0 0 0 3px var(--shade); }
 #view-all:focus-visible ~ .paper-filter [for="view-all"],
 #view-selected:focus-visible ~ .paper-filter [for="view-selected"] { outline: 2px solid var(--blue); outline-offset: 4px; border-radius: 2px; }
 #view-selected:checked ~ .paper-group:not(.group-selected) { display: none; }
@@ -162,13 +175,11 @@ p { margin: 0 0 14px; }
 .reviewer { margin: 25px 0 0; }
 .reviewer strong { color: var(--black); font-size: 1.0625rem; } /* Matches the entry titles above it. */
 
-/* Native, accessible disclosures: every flower heading opens and closes its section. */
+/* Native, accessible disclosures: every section heading opens and closes its section. */
 .toggle > summary { list-style: none; cursor: pointer; width: fit-content; }
 .toggle > summary::-webkit-details-marker { display: none; }
 .toggle > summary::marker { content: ""; }
-.toggle > summary h2 { display: inline-flex; align-items: center; gap: 9px; margin: 0; }
-.toggle .flower { display: block; width: 22px; height: 22px; flex-shrink: 0; transition: transform 150ms ease; }
-.toggle[open] > summary .flower { transform: rotate(30deg); }
+.toggle > summary h2 { display: inline-block; margin: 0; }
 /* Breathing room between an open section's last line and the next divider. */
 .toggle-content { padding-top: 20px; padding-bottom: 20px; }
 .writing-entry { margin-bottom: 12px; }
