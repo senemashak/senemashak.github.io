@@ -3,11 +3,11 @@
    This file uses no external fonts or libraries. */
 :root {
   color-scheme: light;
-  --background: #fcf4f6;
+  --background: #fefafb;
   --text: #292722;
   --black: #111111;
   --blue: #456a82;
-  --mauve: #7d4569; /* Dark pinkish-purple gray: section headings and intro links. */
+  --mauve: #6b3859; /* Dark pinkish-purple gray: section headings and intro links. */
   --orange: #87492a;
   --shade: #efdfe4; /* Light pinkish gray behind links and headings. */
   --shade-strong: #e0c9d1; /* The same, for an already shaded link being pointed at or clicked. */
