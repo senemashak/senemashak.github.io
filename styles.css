@@ -3,14 +3,14 @@
    This file uses no external fonts or libraries. */
 :root {
   color-scheme: light;
-  --background: #fdfafa;
+  --background: #fcf4f6;
   --text: #292722;
   --black: #111111;
   --blue: #456a82;
   --mauve: #7d4569; /* Dark pinkish-purple gray: section headings and intro links. */
   --orange: #87492a;
-  --shade: #efe5e7; /* Light pinkish gray behind links and headings. */
-  --shade-strong: #dfcfd3; /* The same, for an already shaded link being pointed at or clicked. */
+  --shade: #efdfe4; /* Light pinkish gray behind links and headings. */
+  --shade-strong: #e0c9d1; /* The same, for an already shaded link being pointed at or clicked. */
   --stanford-red: #5e0d0d;
   --muted-blue: #456a82;
   --soft-black: #5b564e;
@@ -31,7 +31,8 @@ body {
 }
 a { color: var(--blue); text-decoration: none; }
 a:visited { color: var(--blue); }
-/* Links and section headings are shaded, never underlined. The shadow widens the
+/* Links and section headings are shaded, never underlined, and their text
+   turns black while shaded. The shadow widens the
    shade a little without moving the text. */
 a, .toggle > summary h2, .paper-filter label {
   border-radius: 2px;
@@ -39,10 +40,10 @@ a, .toggle > summary h2, .paper-filter label {
   box-decoration-break: clone;
   -webkit-tap-highlight-color: var(--shade);
 }
-a:active, .toggle > summary:active h2 { background: var(--shade); box-shadow: 0 0 0 3px var(--shade); }
+a:active, .toggle > summary:active h2 { background: var(--shade); box-shadow: 0 0 0 3px var(--shade); color: var(--black) !important; }
 .paper-filter label:active { background: var(--shade); }
 @media (hover: hover) {
-  a:hover, .toggle > summary:hover h2 { background: var(--shade); box-shadow: 0 0 0 3px var(--shade); }
+  a:hover, .toggle > summary:hover h2 { background: var(--shade); box-shadow: 0 0 0 3px var(--shade); color: var(--black) !important; }
   .paper-filter label:hover { background: var(--shade); }
 }
 a:focus-visible, summary:focus-visible {
@@ -114,7 +115,7 @@ p { margin: 0 0 14px; }
 .paper .award, .paper .award:visited, .award { color: var(--orange); }
 .resources a + a { margin-left: 5px; }
 /* arXiv, poster, slides, talk: always shaded, a step darker when pointed at or clicked. */
-.resource-label { padding: 1px 5px; border-radius: 2px; background: var(--shade); color: var(--blue); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.resource-label { padding: 1px 5px; border-radius: 2px; background: var(--shade); color: var(--black); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 a:active .resource-label { background: var(--shade-strong); }
 @media (hover: hover) { a:hover .resource-label { background: var(--shade-strong); } }
 .paper a:has(.resource-label) { background: none; box-shadow: none; }
@@ -132,7 +133,7 @@ a:active .resource-label { background: var(--shade-strong); }
 .paper-view { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
 .paper-filter { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0 0 22px; font-size: 1.2rem; }
 .paper-filter label { color: var(--muted); cursor: pointer; line-height: 1.15; padding: 0 5px; margin-inline: -5px; } /* Keeps the shading short. */
-.paper-filter label:hover { color: var(--text); }
+.paper-filter label:hover, .paper-filter label:active { color: var(--black); }
 #view-all:checked ~ .paper-filter [for="view-all"],
 #view-selected:checked ~ .paper-filter [for="view-selected"] { color: var(--black); background: var(--shade); }
 #view-all:focus-visible ~ .paper-filter [for="view-all"],
