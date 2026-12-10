@@ -91,9 +91,10 @@ p { margin: 0 0 14px; }
   padding-bottom: 24px;
   border-bottom: 1px solid var(--rule);
 }
-.portrait a { display: block; }
+.portrait > a { display: block; }
 .portrait img { display: block; width: 100%; max-width: 170px; height: auto; }
-.email { margin-top: 20px; margin-bottom: 0; }
+.email { margin: 10px 0 0; text-align: center; } /* Centered under the photograph. */
+#intro p:last-child { margin-bottom: 0; }
 .email a, .email a:visited { color: var(--soft-black); }
 .section { padding-top: 9px; scroll-margin-top: 24px; }
 #intro { scroll-margin-top: 24px; }
@@ -216,7 +217,7 @@ a:active .resource-label { background: var(--shade-strong); }
     column-gap: 0;
   }
   .portrait { border: 0; padding: 0; margin-bottom: 26px; max-width: none; }
-  .portrait a { width: min(170px, 100%); margin-inline: auto; }
+  .portrait > a { width: min(170px, 100%); margin-inline: auto; }
   .portrait img { max-width: 170px; }
   #intro { padding-bottom: 25px; }
   .column-main { margin-top: 24px; border-top: 1px solid var(--rule); }
@@ -235,7 +236,9 @@ a:active .resource-label { background: var(--shade-strong); }
   .skip-link { display: none; }
   .site-header { margin-bottom: 20px; }
   .page-grid { display: block; }
-  .portrait { display: none; }
+  .portrait { max-width: none; border: 0; padding: 0; }
+  .portrait > a { display: none; }
+  .email { text-align: left; }
   .paper, .experience-entry, .teaching-entry, .writing-entry { break-inside: avoid; }
   .paper-filter { display: none; }
   .news-list.scrolling { max-height: none !important; overflow: visible; }
