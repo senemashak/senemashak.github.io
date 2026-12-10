@@ -6,7 +6,7 @@ This folder contains an editable static website prepared for **senemashak.github
 
 Extract the ZIP first, then open `index.html` in a web browser. Keep `styles.css` and the `assets` folder next to it. The full-resolution photo is `assets/photo.png`.
 
-Click any section heading — Research, News, Experience, Teaching, or Expository — to show or hide that section. All five start closed. The page has no navigation menu; the headings themselves are the navigation.
+Click any section heading — Research, News, Experience, or Teaching — to show or hide that section. Research and News start open. The page has no navigation menu; the headings themselves are the navigation.
 
 ## 2. Put the site on GitHub Pages
 
@@ -61,11 +61,11 @@ Find `<!-- RESEARCH` and copy one complete `<article class="paper"> ... </articl
 
 ### Update Experience, Teaching, or Expository
 
-Each has an uppercase HTML comment to help you find it. Copy the appropriate complete `article` block for a new entry, keeping it inside that section's `<div class="toggle-content">`.
+Expository entries sit at the end of Research, in the `group-expository` block. Each section has an uppercase HTML comment to help you find it. Copy the appropriate complete `article` block for a new entry, keeping it inside that section's `<div class="toggle-content">`.
 
 ### Open or close a section by default
 
-Research, News, Experience, Teaching, and Expository are each a `<details class="toggle">` element whose heading opens and closes it. All five start collapsed, so the page opens to the introduction, the photograph, and the five headings. To make one start expanded, add the word `open` to its opening tag, as in `<details id="research" class="section toggle" open>`; delete that word to collapse it again.
+Research, News, Experience, and Teaching are each a `<details class="toggle">` element whose heading opens and closes it. Research and News start open; the others start collapsed. To make one start expanded, add the word `open` to its opening tag, as in `<details id="research" class="section toggle" open>`; delete that word to collapse it again.
 
 ### Change the picture
 

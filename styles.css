@@ -147,11 +147,11 @@ a:active .resource-label { background: var(--shade-strong); }
 #view-all:focus-visible ~ .paper-filter [for="view-all"],
 #view-selected:focus-visible ~ .paper-filter [for="view-selected"] { outline: 2px solid var(--blue); outline-offset: 4px; border-radius: 2px; }
 #view-selected:checked ~ .paper-group:not(.group-selected) { display: none; }
-/* Only the undergraduate group keeps its subtitle, shown in the "all" view. */
+/* The undergraduate and expository groups have subtitles, shown in the "all" view. */
 .paper-group .subheading { display: none; }
-.paper-group.group-undergrad .subheading { display: block; margin: 0 0 17px; }
+.paper-group.group-undergrad .subheading, .paper-group.group-expository .subheading { display: block; margin: 0 0 17px; }
 .paper-group + .paper-group { margin-top: 26px; }
-.paper-group + .group-undergrad { margin-top: 34px; }
+.paper-group + .group-undergrad, .paper-group + .group-expository { margin-top: 34px; }
 
 /* News remains below the full portrait on desktop. */
 .news { font-size: 0.9375rem; }
