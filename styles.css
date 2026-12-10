@@ -104,6 +104,14 @@ p { margin: 0 0 14px; }
 .orange, .orange:visited { color: var(--orange); }
 .text-link, .text-link:visited { color: inherit; }
 
+/* The shaded words in the introduction that open the sentence after them. */
+.more { display: inline; margin: 0; padding: 0 5px; border: 0; border-radius: 2px; background: var(--shade); color: var(--black); font: inherit; line-height: 1.15; cursor: pointer; -webkit-tap-highlight-color: var(--shade-strong); }
+.more::after { content: "…"; }
+.more[aria-expanded="true"]::after { content: ","; }
+.more:active { background: var(--shade-strong); }
+@media (hover: hover) { .more:hover { background: var(--shade-strong); } }
+.more:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
 /* Research titles, authors, conferences, and resource links retain their text color. */
 .paper { margin-bottom: 26px; }
 .paper:last-child { margin-bottom: 0; }
