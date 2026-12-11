@@ -30,3 +30,7 @@ The beige, body text, black titles, muted blue, green, orange, and divider color
 - Checked the computed colors for section headings, experience subheadings, paper authors/resources, forthcoming status, instructors, Nina Mishra in News, and AddisCoder.
 
 There are no API keys, access tokens, private repository credentials, or hosting-specific scripts in the package. The GitHub instructions are in `README.md`.
+
+## Tab icon
+
+The leaf tab icon (`favicon.svg`, and `favicon.ico`, `favicon-192.png` and `apple-touch-icon.png` rendered from it) is the 🍃 graphic from Twemoji (https://github.com/jdecked/twemoji), © Twitter, Inc. and other contributors, licensed under CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). It is used unmodified apart from resizing.

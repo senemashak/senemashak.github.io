@@ -22,6 +22,10 @@ There is no need to connect GitHub to ChatGPT. This publishes a separate GitHub-
 
 ```text
 index.html             All website text, research entries, and links
+favicon.svg            Leaf tab icon (Twemoji, CC-BY 4.0)
+favicon.ico            The same leaf for browsers and Google search results
+favicon-192.png        High-resolution leaf for phones and search results
+apple-touch-icon.png   iPhone/iPad home-screen leaf
 styles.css             Fonts, colors, spacing, and responsive layout
 assets/
   photo.png            Original 898 × 1282 photograph, unchanged
