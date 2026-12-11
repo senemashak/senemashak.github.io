@@ -74,27 +74,22 @@ p { margin: 0 0 14px; }
   /* Two independent columns: opening News cannot stretch the sections
      beside it, and opening a section cannot move News. */
   grid-template-areas:
-    "intro intro"
+    "intro portrait"
     "main  side";
   column-gap: 44px;
   align-items: start;
 }
 .page-grid > * { min-width: 0; }
-/* The introduction spans both columns; its text wraps beside and then beneath the
-   photograph. The rule under it has two pieces, one per column, as before. */
-#intro {
-  grid-area: intro; font-size: 1.075rem; padding-bottom: 24px; margin-bottom: 0;
-  background:
-    linear-gradient(var(--rule), var(--rule)) left bottom / calc(100% - 254px) 1px no-repeat,
-    linear-gradient(var(--rule), var(--rule)) right 60px bottom / 150px 1px no-repeat;
-}
-#intro::after { content: ""; display: block; clear: both; }
+#intro { grid-area: intro; font-size: 1.075rem; align-self: stretch; padding-bottom: 24px; border-bottom: 1px solid var(--rule); }
 .column-main { grid-area: main; }
 .column-side { grid-area: side; }
 .portrait {
-  float: right;
-  width: 150px;
-  margin: 4px 60px 12px 44px; /* Lines the photograph up with the News column below. */
+  grid-area: portrait;
+  margin: 0;
+  max-width: 150px; /* The rule underneath ends where the photograph ends. */
+  align-self: stretch;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--rule);
 }
 .portrait > a { display: block; }
 .portrait img { display: block; width: 100%; max-width: 150px; height: auto; }
@@ -217,15 +212,14 @@ a:active .resource-label { background: var(--shade-strong); }
   h1 { font-size: 2.4rem; }
   .page-grid {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "intro" "side" "main"; /* News above Research on phones. */
+    grid-template-areas: "portrait" "intro" "side" "main"; /* News above Research on phones. */
     column-gap: 0;
   }
-  .portrait { float: none; margin: 0 auto 26px; width: min(170px, 100%); }
+  .portrait { border: 0; padding: 0; margin: 0 auto 26px; width: min(170px, 100%); max-width: none; }
   .portrait > a { width: min(170px, 100%); margin-inline: auto; }
   .portrait img { max-width: 170px; }
-  #intro { padding-bottom: 25px; background: none; }
+  #intro { padding-bottom: 25px; }
   .column-main { margin-top: 24px; border-top: 1px solid var(--rule); }
-  .column-side { border-top: 1px solid var(--rule); margin-top: 0; }
 }
 @media (max-width: 480px) {
   .entry-heading { display: block; }
