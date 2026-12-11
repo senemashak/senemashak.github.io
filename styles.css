@@ -18,7 +18,7 @@
   --rule: #d7d0c4;
   --font: Georgia, "Times New Roman", serif;
   font-family: var(--font);
-  font-size: 78%; /* A consistent reduction across the whole site. */
+  font-size: 74%; /* Sets the size of everything; the widths below are scaled to match. */
   scrollbar-gutter: stable;
 }
 * { box-sizing: border-box; }
@@ -52,7 +52,7 @@ a:focus-visible, summary:focus-visible {
   border-radius: 2px;
 }
 .site {
-  max-width: 900px;
+  max-width: 960px;
   padding: 40px 24px 80px;
   margin-inline: auto;
 }
@@ -70,13 +70,13 @@ h3, h4 { color: var(--black); line-height: 1.4; }
 p { margin: 0 0 14px; }
 .page-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 210px;
+  grid-template-columns: minmax(0, 1fr) 211px;
   /* Two independent columns: opening News cannot stretch the sections
      beside it, and opening a section cannot move News. */
   grid-template-areas:
     "intro portrait"
     "main  side";
-  column-gap: 44px;
+  column-gap: 46px;
   align-items: start;
 }
 .page-grid > * { min-width: 0; }
