@@ -18,7 +18,7 @@
   --rule: #d7d0c4;
   --font: Georgia, "Times New Roman", serif;
   font-family: var(--font);
-  font-size: 84%; /* A consistent reduction across the whole site. */
+  font-size: 78%; /* A consistent reduction across the whole site. */
   scrollbar-gutter: stable;
 }
 * { box-sizing: border-box; }
@@ -52,7 +52,7 @@ a:focus-visible, summary:focus-visible {
   border-radius: 2px;
 }
 .site {
-  max-width: 1088px;
+  max-width: 900px;
   padding: 40px 24px 80px;
   margin-inline: auto;
 }
@@ -70,13 +70,13 @@ h3, h4 { color: var(--black); line-height: 1.4; }
 p { margin: 0 0 14px; }
 .page-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 240px;
+  grid-template-columns: minmax(0, 1fr) 210px;
   /* Two independent columns: opening News cannot stretch the sections
      beside it, and opening a section cannot move News. */
   grid-template-areas:
     "intro portrait"
     "main  side";
-  column-gap: 52px;
+  column-gap: 44px;
   align-items: start;
 }
 .page-grid > * { min-width: 0; }
@@ -86,13 +86,13 @@ p { margin: 0 0 14px; }
 .portrait {
   grid-area: portrait;
   margin: 0;
-  max-width: 170px; /* The rule underneath ends where the photograph ends. */
+  max-width: 150px; /* The rule underneath ends where the photograph ends. */
   align-self: stretch;
   padding-bottom: 24px;
   border-bottom: 1px solid var(--rule);
 }
 .portrait > a { display: block; }
-.portrait img { display: block; width: 100%; max-width: 170px; height: auto; }
+.portrait img { display: block; width: 100%; max-width: 150px; height: auto; }
 .email { margin: 6px 0 0; font-size: 1.075rem; color: var(--soft-black); } /* Under the name; same size as the introduction. */
 #intro p:last-child { margin-bottom: 0; }
 .section { padding-top: 9px; scroll-margin-top: 24px; }
