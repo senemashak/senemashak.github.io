@@ -175,6 +175,7 @@ a:active .resource-label { background: var(--shade-strong); }
 /* Experience subsection headings are bold orange; entry titles are bold black. */
 .subheading { margin: 25px 0 17px; color: var(--orange); font-size: 1.125rem; font-weight: 700; }
 .toggle-content > .subheading:first-child { margin-top: 0; }
+.subheading-aside { font-size: 0.8em; font-weight: 400; } /* A smaller note beside a subtitle. */
 .experience-entry, .teaching-entry { margin-bottom: 20px; }
 .experience-entry:last-child, .teaching-entry:last-child { margin-bottom: 0; }
 .entry-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 20px; flex-wrap: wrap; }
