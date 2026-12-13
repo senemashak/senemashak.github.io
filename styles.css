@@ -10,7 +10,9 @@
   --mauve: #6b3859; /* Dark pinkish-purple gray: section headings and intro links. */
   --orange: #87492a;
   --shade: #efdfe4; /* Light pinkish gray behind links and headings. */
-  --shade-strong: #e0c9d1; /* The same, for an already shaded link being pointed at or clicked. */
+  --shade-strong: #e0c9d1;
+  --shade-orange: #f6e4d8; /* Light orange behind the "Previously" toggle. */
+  --shade-orange-strong: #ecd0bd; /* The same, for an already shaded link being pointed at or clicked. */
   --stanford-red: #5e0d0d;
   --muted-blue: #456a82;
   --soft-black: #5b564e;
@@ -117,6 +119,11 @@ p { margin: 0 0 14px; }
 .more:active { background: var(--shade-strong); }
 @media (hover: hover) { .more:hover { background: var(--shade-strong); } }
 .more:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+/* "Previously" is shaded orange and ends with a comma once open. */
+.more-past { background: var(--shade-orange); -webkit-tap-highlight-color: var(--shade-orange-strong); }
+.more-past[aria-expanded="true"]::after { content: ","; }
+.more-past:active { background: var(--shade-orange-strong); }
+@media (hover: hover) { .more-past:hover { background: var(--shade-orange-strong); } }
 
 /* Research titles, authors, conferences, and resource links retain their text color. */
 .paper { margin-bottom: 26px; }
