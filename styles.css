@@ -215,8 +215,8 @@ a:active .resource-label { background: var(--shade-strong); }
   #intro { order: 2; border-bottom: 0; } /* No line above News. */
   .column-side { order: 3; }
   .column-main { order: 4; }
-  .portrait { border: 0; padding: 0; margin: 0 auto 26px; width: min(170px, 100%); max-width: none; }
-  .portrait > a { width: min(170px, 100%); margin-inline: auto; }
+  .portrait { border: 0; padding: 0; margin: 0 0 26px; width: min(170px, 100%); max-width: none; } /* Left-aligned on phones. */
+  .portrait > a { width: min(170px, 100%); }
   .portrait img { max-width: 170px; }
   #intro { padding-bottom: 25px; }
   .column-main { margin-top: 24px; border-top: 1px solid var(--rule); }
