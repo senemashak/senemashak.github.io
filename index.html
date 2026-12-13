@@ -12,7 +12,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=20261213n">
+  <link rel="stylesheet" href="styles.css?v=20261213o">
   <!-- This portable reconstruction is documented in PROVENANCE.md. -->
 </head>
 <body>
@@ -26,6 +26,9 @@
     </header>
 
     <main class="page-grid">
+      <!-- Two independent columns: the left holds the introduction and the sections,
+           the right the photograph and News, so News sits right under the photo. -->
+      <div class="column-left">
       <!-- INTRO: edit your biography in this section. It has no heading. -->
       <section id="intro">
         <p>Hi! I’m Senem, a PhD student at <a class="stanford-red" href="https://www.stanford.edu/">Stanford University</a> advised by <a class="stanford-red" href="https://stanford.edu/~saberi/">Amin Saberi</a> and <a class="stanford-red" href="https://cs.stanford.edu/~aviad/">Aviad Rubinstein</a>.</p>
@@ -33,12 +36,6 @@
         <p>This winter, I am a course assistant for <a href="https://bulletin.stanford.edu/courses/ms%26e-306">MS&amp;E 306: Seminar on Economic Foundations of AI Alignment</a>, taught by <a href="https://web.stanford.edu/~rjohari/">Ramesh Johari</a>. It’s a small, discussion-based class, so come share your thoughts!</p>
       </section>
 
-      <!-- PHOTO: the original upload, not cropped or recompressed. -->
-      <figure class="portrait">
-        <a href="assets/photo.png" target="_blank" rel="noopener" aria-label="Open full-size portrait">
-          <img src="assets/photo.png" alt="Senem beside the waterfront at dusk" width="898" height="1282" fetchpriority="high" decoding="async">
-        </a>
-      </figure>
 
 
       <!-- LEFT COLUMN: the collapsible sections, stacked. -->
@@ -234,6 +231,16 @@
       </details>
       </div>
 
+      </div>
+
+      <div class="column-right">
+      <!-- PHOTO: the original upload, not cropped or recompressed. -->
+      <figure class="portrait">
+        <a href="assets/photo.png" target="_blank" rel="noopener" aria-label="Open full-size portrait">
+          <img src="assets/photo.png" alt="Senem beside the waterfront at dusk" width="898" height="1282" fetchpriority="high" decoding="async">
+        </a>
+      </figure>
+
       <aside class="column-side">
       <!-- NEWS: newest first; copy a whole li block when adding an update. -->
       <details id="news" class="section news toggle">
@@ -286,6 +293,7 @@
         </div>
       </details>
       </aside>
+      </div>
     </main>
   </div>
 
