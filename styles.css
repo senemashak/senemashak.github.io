@@ -152,7 +152,7 @@ a:active .resource-label { background: var(--shade-strong); }
 /* The undergraduate and expository groups have subtitles, shown in the "all" view. */
 .paper-group .subheading { display: none; }
 .paper-group.group-undergrad .subheading { display: block; margin: 0 0 17px; }
-.paper-group.group-expository .subheading { display: inline-block; margin: 0; } /* A shaded toggle, like the Experience groups. */
+.paper-group.group-expository .subheading { display: inline-block; margin: 0; color: var(--orange); } /* A shaded toggle, like the Experience groups. */
 .paper-group + .paper-group { margin-top: 26px; }
 .paper-group + .group-undergrad, .paper-group + .group-expository { margin-top: 34px; }
 
