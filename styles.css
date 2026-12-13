@@ -11,8 +11,8 @@
   --orange: #87492a;
   --shade: #efdfe4; /* Light pinkish gray behind links and headings. */
   --shade-strong: #e0c9d1;
-  --shade-orange: #f6e4d8; /* Light orange behind the "Previously" toggle. */
-  --shade-orange-strong: #ecd0bd; /* The same, for an already shaded link being pointed at or clicked. */
+  --shade-orange: #efcfb9; /* Light orange behind the "Previously" toggle. */
+  --shade-orange-strong: #e4b99c; /* The same, for an already shaded link being pointed at or clicked. */
   --stanford-red: #5e0d0d;
   --muted-blue: #456a82;
   --soft-black: #5b564e;
