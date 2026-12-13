@@ -181,7 +181,9 @@ a:active .resource-label { background: var(--shade-strong); }
 .subtoggle > summary { list-style: none; cursor: pointer; width: fit-content; }
 .subtoggle > summary::-webkit-details-marker { display: none; }
 .subtoggle > summary::marker { content: ""; }
-.subtoggle > summary h3 { display: inline-block; margin: 0; }
+.subtoggle > summary h3 { display: inline-block; margin: 0; padding: 0 5px; line-height: 1.3; background: var(--shade); color: var(--black); } /* Always shaded, like the intro toggles. */
+.subtoggle > summary:active h3 { background: var(--shade-strong); box-shadow: none; }
+@media (hover: hover) { .subtoggle > summary:hover h3 { background: var(--shade-strong); box-shadow: none; } }
 .subtoggle[open] > summary { margin-bottom: 17px; }
 .subtoggle[open] + .subtoggle { margin-top: 25px; }
 .subheading-aside { font-size: 0.8em; font-weight: 400; } /* A smaller note beside a subtitle. */
