@@ -86,10 +86,9 @@ p { margin: 0 0 14px; }
 .portrait {
   grid-area: portrait;
   margin: 0;
-  max-width: 150px; /* The rule underneath ends where the photograph ends. */
+  max-width: 150px;
   align-self: stretch;
-  padding-bottom: 24px;
-  border-bottom: 1px solid var(--rule);
+  padding-bottom: 24px; /* No rule underneath: News starts without a line above it. */
 }
 .portrait > a { display: block; }
 .portrait img { display: block; width: 100%; max-width: 150px; height: auto; }
