@@ -1,5 +1,5 @@
 /* Senem Işık — portable academic website.
-   Change palette values here. All text stays in the same serif family.
+   Change palette values here. All text uses Arial.
    This file uses no external fonts or libraries. */
 :root {
   color-scheme: light;
@@ -16,7 +16,7 @@
   --soft-black: #5b564e;
   --muted: #736e65;
   --rule: #d7d0c4;
-  --font: Georgia, "Times New Roman", serif;
+  --font: Arial, "Helvetica Neue", Helvetica, sans-serif;
   font-family: var(--font);
   font-size: 74%; /* Sets the size of everything; the widths below are scaled to match. */
   scrollbar-gutter: stable;

@@ -9,7 +9,7 @@ This is a **new, portable reconstruction**, not the original source repository o
 - The owner's Google Site for text and link destinations: https://sites.google.com/view/senem-ashak/home
 - The subsequent content, layout, typography, color, and removal instructions in the conversation.
 
-The beige, body text, black titles, muted blue, green, orange, and divider colors were sampled from the saved previews. The responsive layout was rebuilt rather than copied from inaccessible CSS. The flower is a recreated SVG based on the saved preview; it is used consistently for the tab and Expository toggle. Exact typography can also vary with the serif fonts installed on the viewer's computer. No font files are included.
+The beige, body text, black titles, muted blue, green, orange, and divider colors were sampled from the saved previews. The responsive layout was rebuilt rather than copied from inaccessible CSS. The flower is a recreated SVG based on the saved preview; it is used consistently for the tab and Expository toggle. The site uses Arial (falling back to Helvetica or another sans-serif font installed on the viewer's computer). No font files are included.
 
 ## Items to review before treating this as your definitive copy
 
