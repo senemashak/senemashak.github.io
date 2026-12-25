@@ -89,6 +89,7 @@ p { margin: 0 0 14px; }
 .column-main { grid-area: main; margin-top: 9px; border-top: 1px solid var(--rule); } /* The line between News and the sections. */
 .portrait > a { display: block; }
 .portrait img { display: block; width: 100%; max-width: 150px; height: auto; }
+.cv-link { margin-top: 8px; text-align: left; font-size: 1.075rem; } /* "CV" under the photo, same size as the introduction. */
 .email { margin: 6px 0 0; font-size: 1.075rem; color: var(--soft-black); } /* Under the name; same size as the introduction. */
 #intro p:last-child { margin-bottom: 0; }
 .section { padding-top: 9px; scroll-margin-top: 24px; }
