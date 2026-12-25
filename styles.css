@@ -108,6 +108,7 @@ p { margin: 0 0 14px; }
 .more:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 /* "Previously" looks the same, but ends with a comma once open. */
 .more-past[aria-expanded="true"]::after { content: ","; }
+.more-q::after, .more-q[aria-expanded="true"]::after { content: none; } /* "what’s MS&E?" is already a question. */
 
 /* Research titles, authors, conferences, and resource links retain their text color. */
 .paper { margin-bottom: 26px; }
