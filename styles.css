@@ -200,6 +200,7 @@ a:active .resource-label { background: var(--shade-strong); }
 .experience-entry p, .teaching-entry p { color: var(--soft-black); }
 .experience-entry a, .experience-entry a:visited, .teaching-entry a, .teaching-entry a:visited { color: inherit; }
 .teaching-entry .addiscoder, .teaching-entry .addiscoder:visited { color: var(--blue); }
+.teaching-entry .orange, .teaching-entry .orange:visited { color: var(--orange); }
 .featured-teaching-entry .entry-heading h3,
 .featured-teaching-entry .entry-heading h3 a,
 .featured-teaching-entry .entry-heading h3 a:visited { color: var(--muted-blue); }
